@@ -1,0 +1,4 @@
+# One Host row: registers the Kilo free-pool model provider. No browser half.
+- insert:
+    - id: trial-models
+      name: '@local/trial-models'

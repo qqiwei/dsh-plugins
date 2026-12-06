@@ -13,6 +13,14 @@ DeepSeek Harness 的插件集合，一个插件一个目录。
       <a href="./usage/docs/screenshot.png"><img src="./usage/docs/screenshot.png" width="640" alt="usage 状态栏：CACHE HIT、COST、CTX 三组数值"></a>
     </td>
   </tr>
+  <tr>
+    <td valign="top"><a href="./trial-models"><code>trial-models</code></a></td>
+    <td>Kilo AI 公共免费池的最小 provider：无需账号、Key 或登录态，动态拉取 <code>isFree</code> 模型并注册到 <code>trial-models</code> 车道；无浏览器界面，模型增减不需要改代码。<br>
+      模型选择器里搜 <code>free</code> 即可看到 <code>Trial models (Kilo free)</code> 分组。<br>
+      <a href="./trial-models/docs/screenshot.png"><img src="./trial-models/docs/screenshot.png" width="640" alt="模型选择器搜索 free，展开 Trial models (Kilo free) 分组，列出 Auto Free、OpenRouter Free Models Router 等模型"></a><br>
+      <a href="./trial-models#安装"><code>github:qqiwei/dsh-plugins#path:/trial-models</code></a>
+    </td>
+  </tr>
 </table>
 
 ## 安装
