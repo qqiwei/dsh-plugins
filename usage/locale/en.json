@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "usage",
+    "description": "Replaces the composer statistics row with one status line under the input card: cache hit (session and last ask), estimated cost (today, session, session today) and context occupancy. The line itself is the button that switches the session model."
+  }
+}

@@ -1,0 +1,5 @@
+# One Host row: it serves the usage snapshot route the browser half polls
+# (`/api/usage/summary`) and reads session logs through ctx.sessionQuery.
+- insert:
+    - id: usage
+      name: '@local/usage'
