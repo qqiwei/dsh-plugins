@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "试用模型",
+    "description": "把 Kilo AI 公共免费模型池注册为 trial-models 车道，只放行白名单上的模型（默认仅 upstage/solar-mini-4-5-free）。其余免费模型默认拒绝并记入名单账本；发现新模型时写日志并提供只读状态接口供评审。无需账号、Key 或登录态，也没有浏览器界面。"
+  }
+}

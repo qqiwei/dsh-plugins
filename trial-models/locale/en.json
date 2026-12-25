@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "trial-models",
+    "description": "Adds Kilo AI's public free model pool as the trial-models provider, exposing only models on the configured allowlist (upstage/solar-mini-4-5-free by default). Every other free model is denied by default and recorded in a roster ledger; newly seen models are logged and served on a read-only status route for review. No account, API key, or login is required, and there is no browser UI."
+  }
+}

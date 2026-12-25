@@ -1,0 +1,20 @@
+# One Host row: it serves the usage snapshot route the browser half polls
+# (`/api/usage/summary`) and reads session logs through ctx.sessionQuery.
+# `config.metric` picks the first clause: auto = money for models with a unit
+# price, tokens for the rest; cost = money for all; tokens = tokens for all.
+# `config.prices` is the unit-price table (CNY per million tokens). The
+# built-in Flash/Pro rates are defaults; prices here override them by canonical
+# model id, `null` removes a default, and a flat row needs no `off`/`peak`:
+#   prices:
+#     deepseek-v4.1-flash:
+#       off:  { hit: 0.02, miss: 1, out: 4 }
+#       peak: { hit: 0.04, miss: 2, out: 8 }
+#     my-model: { hit: 0, miss: 0.5, out: 1 }
+# A model without a price entry is shown as tokens, never as an estimate.
+# To change config, edit your profile's cordis.patch.yml entry for `usage`
+# (see README); editing here is overwritten on the next install.
+- insert:
+    - id: usage
+      name: '@local/usage-deepseek-v4-1-flash'
+      config:
+        metric: auto

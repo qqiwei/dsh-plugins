@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "usage_deepseek_v4_1_flash",
+    "description": "When the session model is DeepSeek V4.1 Flash, replaces the composer statistics row with one status line: cache hit, DeepSeek API-key cost and context occupancy, plus a peak/off-peak badge. Other models keep the harness default row."
+  }
+}

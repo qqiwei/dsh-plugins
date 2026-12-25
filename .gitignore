@@ -1,0 +1,13 @@
+# macOS / editors
+.DS_Store
+*.swp
+*~
+
+# Logs
+*.log
+
+# Node / pnpm dependencies and build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo

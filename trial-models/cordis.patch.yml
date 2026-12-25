@@ -1,0 +1,10 @@
+# One Host row: registers the Kilo free-pool model provider. No browser half.
+# `config.allowlist` is the whitelist: only these ids are registered with dsh.
+# Every other upstream id is denied and recorded in the roster ledger.
+# Override `allowlist` in your profile's cordis.patch.yml to add a model.
+- insert:
+    - id: trial-models
+      name: '@local/trial-models'
+      config:
+        allowlist:
+          - upstage/solar-mini-4-5-free
